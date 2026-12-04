@@ -50,3 +50,4 @@ tls-keys/*.jks
 tls-keys/truststore.p12
 *.p12
 *.jks
+.gortex/
